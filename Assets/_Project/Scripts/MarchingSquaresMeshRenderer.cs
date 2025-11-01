@@ -181,7 +181,6 @@ public class MarchingSquaresMeshRenderer : MonoBehaviour
         mesh.triangles = meshTriangles.ToArray();
         mesh.RecalculateNormals();
         mesh.RecalculateBounds();
-
     }
     
     private void PopulateMeshData(params Vector3[] vertices)

@@ -248,6 +248,7 @@ public class Square
     }
 }
 
+[Serializable]
 public class CornerNode : Node
 {
     public float density = 0;
@@ -260,6 +261,26 @@ public class CornerNode : Node
     // }
     
     public CornerNode(Vector3 position, float density) : base(position)
+    {
+        this.density = density;
+        // top = new Node(position + Vector3.up * squareSize / 2);
+        // right = new Node(position + Vector3.right * squareSize / 2);
+    }
+}
+
+[Serializable]
+public class CornerNodeInt : Node
+{
+    public int density = 0;
+
+    // public CornerNode(Vector3 position, float density, float squareSize) : base(position)
+    // {
+    //     this.density = density;
+    //     top = new Node(position + Vector3.up * squareSize / 2);
+    //     right = new Node(position + Vector3.right * squareSize / 2);
+    // }
+    
+    public CornerNodeInt(Vector3 position, int density) : base(position)
     {
         this.density = density;
         // top = new Node(position + Vector3.up * squareSize / 2);
